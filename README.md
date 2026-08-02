@@ -12,13 +12,13 @@
 - **Reliability & Security:** Prometheus, Grafana, Gitleaks, Bandit, Trivy, Checkov, Suricata
 
 ## Репозитории
-Здесь собраны мои учебные и проектные работы по QA Automation, DevOps и Python.
+Здесь собраны мои учебные проекты по QA Automation, DevOps и Python.
 
 - [devops-diploma](https://github.com/AlexeyKuzko/devops-diploma) — дипломный проект магистратуры: GitLab CI/CD, Django, Docker, security checks, Terraform, Ansible, health checks, rollback и monitoring.
 
 - [devops-cloud-engineering-labs](https://github.com/AlexeyKuzko/devops-cloud-engineering-labs) — набор лабораторных проектов по DevOps: контейнеризация, IaC, Kubernetes/Helm, базы данных, observability и Suricata IDS/IPS.
 
-- [python-aqa-projects](https://github.com/AlexeyKuzko/python-aqa-projects) — портфолио по автоматизации тестирования и Python: pytest, API/UI, Selenium, Page Object, CI и алгоритмы. [GitHub Pages](https://alexeykuzko.github.io/python-aqa-projects/).
+- [python-aqa-projects](https://github.com/AlexeyKuzko/python-aqa-projects) — портфолио проектов с курсов по алгоритмам, Python, автоматизации тестирования, а также несколько тестовых заданий с собесов: pytest, API/UI, Selenium, Page Object, CI; [GitHub Pages](https://alexeykuzko.github.io/python-aqa-projects/).
 
 ## Контакты
 
