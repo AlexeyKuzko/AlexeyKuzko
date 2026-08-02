@@ -1,8 +1,7 @@
 # Alexey Kuzko
 
-**Python Engineer — QA Automation · DevOps · Backend**
+Последние шесть лет работаю в cybersecurity, сейчас — **Senior Software Quality Engineer**.
 
-Последние шесть лет работаю в cybersecurity, сейчас — Senior Software Quality Engineer.
 Основной профиль — AQA на Python; окончил магистратуру по DevOps-направлению, теперь развиваюсь в backend-разработке.
 
 ## Технологии
