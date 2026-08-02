@@ -9,7 +9,7 @@
 
 ### DevOps Engineering
 
-- [django-release-engineering](https://github.com/AlexeyKuzko/django-release-engineering)
+- [devops-diploma](https://github.com/AlexeyKuzko/devops-diploma)
 
 Дипломный проект по доставке Django LMS: GitLab CI, Docker, Terraform, Ansible, health checks, rollback и мониторинг.
 
@@ -19,10 +19,9 @@
 
 ### Python & AQA
 
-- [python-qa-engineering-labs](https://github.com/AlexeyKuzko/python-qa-engineering-labs)
+- [python-aqa-projects](https://github.com/AlexeyKuzko/python-aqa-projects)
 
-Архив пройденных курсов по базовому Python и Go, основам алгоритмов и Auto QA, а также несколько тестовых заданий с собесов.
-А еще тут прикручен GitHub Actions и Pages. 
+Архив проектных работ по курсам по Python и Go, основам алгоритмов и Auto QA, а также несколько тестовых заданий с собесов.
 
 ## Контакты
 
