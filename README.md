@@ -22,6 +22,7 @@
 
 ## Контакты
 
-[LinkedIn](https://www.linkedin.com/in/alexeykuzko/) ·
 [Telegram](https://t.me/kuzkoalexey) ·
-[Email](mailto:kuzkoalexey@icloud.com)
+[Email](mailto:kuzkoalexey@icloud.com) ·
+[LinkedIn](https://www.linkedin.com/in/alexeykuzko) ·
+[Habr](https://career.habr.com/alexey_kuzko) 
