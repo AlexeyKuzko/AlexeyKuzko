@@ -1,30 +1,28 @@
 # Alexey Kuzko
 
-Мой профессиональный интерес — архитектура фреймворков авто-тестирования с фокусом на надежность и прозрачный фидбек о качестве релизов.
+**T-shaped Python Engineer: AQA, DevOps и backend**
 
-Работаю в сфере информационной безопасности, окончил магистратуру ИТМО по DevOps-направлению, сейчас прохожу профессиональную переподготовку по направлению Python Backend Development.
+Senior Software Quality Engineer с 6-летним опытом в cybersecurity. Проектирую Python-фреймворки автоматизации и тестовую инфраструктуру, развиваю CI/CD и помогаю командам принимать обоснованные решения о готовности релиза.
 
-## Репозитории
-Репозитории в этом профиле содержат мои учебные проекты.
+Моя основная глубина — Python и Quality Engineering. DevOps использую для воспроизводимых окружений и быстрой обратной связи, backend развиваю как смежное инженерное направление.
 
-### DevOps Engineering
+## Технологии
 
-- [devops-diploma](https://github.com/AlexeyKuzko/devops-diploma)
+- **Quality Engineering:** Python, pytest, Selenium, Playwright, Requests, Allure
+- **Backend & Data:** Django, REST API, PostgreSQL, MySQL, MS SQL, Redis
+- **DevOps:** Linux, Bash, GitLab CI/CD, GitHub Actions, Docker, Kubernetes, Helm, Terraform, Ansible, Yandex Cloud
+- **Reliability & Security:** Prometheus, Grafana, Gitleaks, Bandit, Trivy, Checkov, Suricata
 
-Дипломный проект по доставке Django LMS: GitLab CI, Docker, Terraform, Ansible, health checks, rollback и мониторинг.
+## Избранные проекты
 
-- [devops-cloud-engineering-labs](https://github.com/AlexeyKuzko/devops-cloud-engineering-labs)
+- [python-aqa-projects](https://github.com/AlexeyKuzko/python-aqa-projects) — портфолио по автоматизации тестирования и Python: pytest, API/UI, Selenium, Page Object, CI и алгоритмы. [GitHub Pages](https://alexeykuzko.github.io/python-aqa-projects/).
 
-Архив лабораторных работ по DevOps и облачным технологиям: CI/CD, Linux, Bash, IaC, БД (PostgreSQL\MySQL), контейнеризация\оркестрация (Docker, Kubernetes, Helm), observability (Prometheus, Grafana) и немного кибербез (Suricata IDS/IPS). 
+- [devops-diploma](https://github.com/AlexeyKuzko/devops-diploma) — release engineering для Django LMS: GitLab CI/CD, Docker, security checks, Terraform, Ansible, health checks, rollback и monitoring.
 
-### Python & AQA
-
-- [python-aqa-projects](https://github.com/AlexeyKuzko/python-aqa-projects)
-
-Архив проектных работ по курсам по Python и Go, основам алгоритмов и Auto QA, а также несколько тестовых заданий с собесов.
+- [devops-cloud-engineering-labs](https://github.com/AlexeyKuzko/devops-cloud-engineering-labs) — 11 DevOps/cloud snapshots: контейнеризация, IaC, Kubernetes/Helm, базы данных, observability и Suricata IDS/IPS.
 
 ## Контакты
 
-- [LinkedIn](https://www.linkedin.com/in/alexeykuzko/)
-- [Telegram](https://t.me/kuzkoalexey)
-- [Email](mailto:kuzkoalexey@icloud.com)
+[LinkedIn](https://www.linkedin.com/in/alexeykuzko/) ·
+[Telegram](https://t.me/kuzkoalexey) ·
+[Email](mailto:kuzkoalexey@icloud.com)
