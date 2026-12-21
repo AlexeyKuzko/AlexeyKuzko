@@ -1,27 +1,45 @@
 # Alexey Kuzko
 
-Последние шесть лет работаю в cybersecurity, сейчас — **Senior Software Quality Engineer**.
+Software Engineer with 6+ years in cybersecurity, specializing in quality engineering and DevOps.
 
-Основной профиль — AQA на Python; окончил магистратуру по DevOps-направлению, теперь развиваюсь в backend-разработке.
+I develop automation frameworks and internal tools in Python, build test infrastructure, and maintain CI/CD pipelines.<br>
+I’m currently exploring full-stack development with an AI-first approach, focusing on backend engineering in Go.
 
-## Технологии
+- **Currently:** Senior Software Quality Engineer at Positive Technologies
+- **Education:** Master's degree in DevOps Engineering, ITMO University
 
-- **Quality Engineering:** Python, pytest, Selenium, Playwright, Requests, Allure
-- **Backend & Data:** Django, REST API, PostgreSQL, MySQL, MS SQL, Redis
-- **DevOps:** Linux, Bash, GitLab CI/CD, GitHub Actions, Docker, Kubernetes, Helm, Terraform, Ansible, Yandex Cloud
-- **Reliability & Security:** Prometheus, Grafana, Gitleaks, Bandit, Trivy, Checkov, Suricata
+## Tech Stack
 
-## Репозитории
-Здесь собраны мои учебные проекты по QA Automation, DevOps и Python.
+| Area | Technologies |
+|---|---|
+| Languages | Python, Go, Bash, SQL |
+| Backend | FastAPI, Django, REST API, PostgreSQL, Redis, Elasticsearch |
+| Quality Engineering | pytest, Playwright, Selenium, Requests, Allure, Locust |
+| DevOps | Linux, Docker, Kubernetes, Helm, Terraform, Ansible, GitLab CI/CD, GitHub Actions |
+| Observability & Security | Prometheus, Grafana, OpenTelemetry, Jaeger, Trivy, Gitleaks |
 
-- [devops-diploma](https://github.com/AlexeyKuzko/devops-diploma) — дипломный проект магистратуры: GitLab CI/CD, Django, Docker, security checks, Terraform, Ansible, health checks, rollback и monitoring.
+## Featured Projects
 
-- [devops-cloud-engineering-labs](https://github.com/AlexeyKuzko/devops-cloud-engineering-labs) — набор лабораторных проектов по DevOps: контейнеризация, IaC, Kubernetes/Helm, базы данных, observability и Suricata IDS/IPS.
+### [python-backend-services](https://github.com/AlexeyKuzko/python-backend-services)
 
-- [python-aqa-projects](https://github.com/AlexeyKuzko/python-aqa-projects) — портфолио проектов с курсов по алгоритмам, Python, автоматизации тестирования, а также несколько тестовых заданий с собесов: pytest, API/UI, Selenium, Page Object, CI; [GitHub Pages](https://alexeykuzko.github.io/python-aqa-projects/).
+Movie catalogue backend with role-based access control, full-text search, incremental ETL and caching.
 
-## Контакты
+- 343 automated tests with CI and coverage reporting.
+- Reduced p95 search latency on page 10 from **200 ms to 39 ms** in a [local benchmark](https://github.com/AlexeyKuzko/python-backend-services/blob/main/docs/performance.md).
+- Integration tests covering cache isolation, access revocation and service outages.
 
-[Telegram](https://t.me/kuzkoalexey) ·
-[Email](mailto:kuzkoalexey@icloud.com) ·
-[LinkedIn](https://www.linkedin.com/in/alexeykuzko)
+### [devops-diploma](https://github.com/AlexeyKuzko/devops-diploma)
+
+Master's project focused on release engineering for a Django application. Covers CI/CD, infrastructure provisioning, security scanning, deployment, health checks, rollback and monitoring.
+
+### [python-aqa-projects](https://github.com/AlexeyKuzko/python-aqa-projects)
+
+Python and test automation portfolio covering unit, API and UI testing, Page Object patterns and continuous integration.
+
+### [devops-cloud-engineering-labs](https://github.com/AlexeyKuzko/devops-cloud-engineering-labs)
+
+Hands-on infrastructure labs covering containerization, infrastructure as code, Kubernetes, cloud services, observability and network security.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alexeykuzko/) · [Telegram](https://t.me/kuzkoalexey) · [Email](mailto:kuzkoalexey@icloud.com)
