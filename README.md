@@ -24,10 +24,6 @@ I’m currently exploring full-stack development with an AI-first approach, focu
 
 Movie catalogue backend with role-based access control, full-text search, incremental ETL and caching.
 
-- 343 automated tests with CI and coverage reporting.
-- Reduced p95 search latency on page 10 from **200 ms to 39 ms** in a [local benchmark](https://github.com/AlexeyKuzko/python-backend-services/blob/main/docs/performance.md).
-- Integration tests covering cache isolation, access revocation and service outages.
-
 ### [devops-diploma](https://github.com/AlexeyKuzko/devops-diploma)
 
 Master's project focused on release engineering for a Django application. Covers CI/CD, infrastructure provisioning, security scanning, deployment, health checks, rollback and monitoring.
